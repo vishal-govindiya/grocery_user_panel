@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "313489326662",
+    "project_id": "groceryuser-346ce",
+    "storage_bucket": "groceryuser-346ce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:313489326662:android:5ca3f71b4d4e7e291dc047",
+        "android_client_info": {
+          "package_name": "com.example.grocery_user_panel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEFkDK97ETbjmoQeqrjHF8AR66wQy8ats"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
